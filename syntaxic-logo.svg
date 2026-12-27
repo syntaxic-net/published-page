@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1080">
+  <defs>
+    <style>
+      .cls-1{fill:url(#q)}
+    </style>
+    <linearGradient id="q" x1="288.229" y1="540" x2="778.996" y2="652.702" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0000ff"/>
+      <stop offset="0" stop-color="#014dff"/>
+      <stop offset="0.4899" stop-color="#21fffa"/>
+      <stop offset="1" stop-color="#7600ff"/>
+    </linearGradient>
+  </defs>
+  <title>syntaxic-logo</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M540 226.532 L726.947 39.583 L657.106 343.638 L733.76 420.292 C720.334 426.811 708.169 435.521 697.732 445.959 L791.771 539.998 L697.732 634.037 C708.169 644.474 720.332 653.184 733.757 659.702 L540 853.459 L353.04 1040.417 L422.889 736.348 L346.243 659.702 C359.668 653.184 371.831 644.474 382.268 634.037 L288.229 539.998 L382.268 445.959 C371.831 435.521 359.666 426.811 346.24 420.292 Z M580.527 267.062 L455.138 812.93 L499.469 812.93 L624.858 267.062 Z" class="cls-1"/>
+  </g>
+</svg>
